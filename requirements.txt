@@ -1,0 +1,16 @@
+pandas
+numpy
+tqdm
+torch
+transformers
+peft
+deepspeed
+bitsandbytes
+datasets
+evaluate
+scipy
+scikit-learn
+accelerate
+sentencepiece
+safetensors
+wandb

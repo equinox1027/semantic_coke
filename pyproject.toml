@@ -1,0 +1,8 @@
+[project]
+name = "semantic-coke"
+version = "0.1.0"
+description = "Semantic entropy based CoKE-style data construction"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["semantic_coke"]

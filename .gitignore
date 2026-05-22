@@ -1,0 +1,49 @@
+# ============== AI项目专属：模型/训练断点/日志 ==============
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.h5
+*.onnx
+checkpoints/
+checkpoint/
+ckpt/
+ckpts/
+logs/
+runs/
+output/
+outputs/
+results/
+tensorboard/
+weights/
+
+# ============== 数据集/大文件 ==============
+data/
+dataset/
+images/
+labels/
+*.jpg
+*.png
+*.tif
+*.zip
+*.tar
+
+# ============== Python缓存/虚拟环境 ==============
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# ============== 系统/IDE临时文件 ==============
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/
+
+# ============== 私密配置 ==============
+.env
+local_config.yaml
